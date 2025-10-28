@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ngulik-1</title>
+  </head>
+  <body>
+    <h1>
+      Ngulik-1 Latihan html<br /><br />
+      Header 1: Selamat Datang di Latihan HTML
+    </h1>
+    <h2>Header 2: Judul A</h2>
+    <h3>Header 3: Judul B</h3>
+    <h4>Header 4: Judul C</h4>
+    <h5>Header 5: Judul D</h5>
+    <h6>Header 6: Judul E</h6>
+    <hr />
+    <br />
+
+    <p>
+      Ini adalah paragraf kedua. Buat: <b>Teks tebal</b>, <i>teks miring</i>,
+      <u>dan teks garis bawah.</u>
+    </p>
+
+    <p>
+      Kunjungi <a href="google.com">Google</a> untuk mencari
+      <i
+        ><u><b>informasi.</b></u></i
+      >
+    </p>
+    <hr />
+
+    <h2>Gambar</h2>
+    <img
+      src="image/g9.png"
+      alt="Big Hero 6"
+      title="Big Hero 6"
+      width="150"
+      height="200"
+    />
+    <hr />
+
+    <h2>Daftar Belanja</h2>
+    <ul>
+      <li>Beras</li>
+      <ol>
+        <li>Pulen</li>
+        <li>Pera</li>
+        <li>Merah</li>
+      </ol>
+      <li>Telur</li>
+      <ol>
+        <li>Ayam</li>
+        <li>Bebek</li>
+        <li>Puyuh</li>
+      </ol>
+      <li>Sayur</li>
+      <ol>
+        <li>Bayam</li>
+        <li>Kangkung</li>
+        <li>Brokoli</li>
+      </ol>
+    </ul>
+    <hr />
+
+    <h2>Langkah Memasak</h2>
+    <ol>
+      <li>Cuci beras</li>
+
+      <li>Masukkan ke rice cooker</li>
+      <li>Tunggu sampai matang</li>
+    </ol>
+    <hr />
+    <!-- Tabel -->
+    <h2>Tabel biodata</h2>
+    <table border="10" cellpadding="50" cellspacing="10">
+      <tr>
+        <th>Nama</th>
+        <th>Umur</th>
+        <th>Kota</th>
+      </tr>
+
+      <tr>
+        <td>Ani</td>
+        <td>20</td>
+        <td>Jakarta</td>
+      </tr>
+
+      <tr>
+        <td>Budi</td>
+        <td>22</td>
+        <td>Bandung</td>
+      </tr>
+    </table>
+    <br />
+    <hr />
+
+    <h2>Formulir Kontak</h2>
+    <form action="#" method="post">
+      <!-- nama lengkap -->
+      <label for="Nama">Nama:</label><br />
+      <input
+        type="text"
+        placeholder="Nama Lengkap"
+        id="nama"
+        name="nama"
+      /><br /><br />
+
+      <!-- kelas -->
+      <label for="kelas">Kelas:</label><br />
+      <input
+        type="number"
+        placeholder="10"
+        id="kelas"
+        name="kelas"
+        min="10"
+        max="12"
+      />
+      <br /><br />
+
+      <!-- gender -->
+      <label for="gender">Jenis Kelamin</label>
+      <label
+        ><br /><input
+          type="radio"
+          id="gender"
+          name="gender"
+          value="Pria"
+        />Pria</label
+      >
+
+      <label
+        ><input
+          type="radio"
+          id="gender"
+          name="gender"
+          value="Wanita"
+        />Wanita</label
+      >
+      <br /><br />
+
+      <!-- tanggal lahir -->
+      <label for="tanggal lahir">Tanggal Lahir:</label><br />
+      <input type="date" name="tanggal lahir" id="tanggal lahir" /><br /><br />
+
+      <!-- nomor telepon -->
+      <label for="telepon">Nomor Telepon:</label><br />
+      <input
+        type="tel"
+        placeholder="0812-8769-8879"
+        id="telepon"
+        name="telepon"
+      />
+      <br /><br />
+
+      <!-- nomor absen -->
+      <label for="nomor absen">Nomor Absen:</label><br />
+      <input
+        type="number"
+        placeholder="15"
+        name="nomor absen"
+        id="nomor absen"
+      />
+      <br /><br />
+
+      <!-- email -->
+      <label for="email">Email:</label><br />
+      <input
+        type="email"
+        placeholder="contoh@gmail.com"
+        name="email"
+        id="email"
+      />
+      <br />
+      <br />
+
+      <!-- url -->
+      <label for="url">URL Project:</label><br />
+      <input type="url" placeholder="https://contoh.com" name="url" id="url" />
+      <br /><br />
+
+      <!-- file -->
+      <label for="file">Pilih File:</label><br />
+      <input type="file" name="file" id="file" /> <br /><br />
+
+      <!-- tanggal dan waktu -->
+      <label for="tanggal dan waktu">Tanggal dan Waktu:</label> <br />
+      <input
+        type="datetime-local"
+        name="tanggal dan waktu"
+        id="tanggal dan waktu"
+      />
+      <br /><br />
+
+      <!-- pesan -->
+      <label for="pesan">Pesan:</label><br />
+      <textarea placeholder="Ketikkan sesuatu" name="pesan" id="pesan">
+Pesan</textarea
+      >
+      <br /><br />
+
+      <!-- checkbox -->
+      <label for="hobi">Hobi:</label><br />
+      <label
+        ><input
+          type="checkbox"
+          value="Membaca"
+          name="hobi"
+          id="hobi"
+        />Membaca</label
+      >
+
+      <label
+        ><input
+          type="checkbox"
+          value="Olahraga"
+          name="hobi"
+          id="hobi"
+        />Olahraga</label
+      ><br /><br />
+
+      <!-- Password -->
+      <label for="password">Password</label><br />
+      <input
+        type="password"
+        placeholder="Masukkan password"
+        name="password"
+        id="password"
+      /><br /><br />
+
+      <!-- kesulitan tugas -->
+      <label for="range">Kesulitan Tugas:</label><br />
+      <input type="range" name="range" id="range" /> <br /><br />
+
+      <!-- mapel -->
+      <label for="mapel">Cari Mata Pelajaran:</label><br />
+      <input
+        type="search"
+        placeholder="cari ..."
+        name="mapel"
+        id="mapel"
+      /><br /><br />
+
+      <!-- button kirim -->
+      <label for="kirim">Kirimkan jawaban Anda!</label><br />
+      <button type="submit">Kirim</button><br /><br />
+
+      <input type="reset" value="reset" name="reset" id="reset" />
+      <hr />
+    </form>
+
+    <!-- audio -->
+    <h2>Audio</h2>
+    <audio controls>
+      <source
+        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        type="audio/mpeg"
+      />
+    </audio>
+    <hr />
+
+    <!-- video -->
+    <h2>Video</h2>
+    <video width="320" height="240" controls>
+      <source
+        src="https://www.w3schools.com/html/mov_bbb.mp4"
+        type="video/mp4"
+      />
+    </video>
+  </body>
+</html>
